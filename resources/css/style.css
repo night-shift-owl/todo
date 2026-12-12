@@ -105,6 +105,16 @@ header button svg .fill {
   padding: 15px;
 }
 
+.counter {
+  width: 100%;
+  float: left;
+  margin: 0 0 10px 0;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #7e8a87;
+}
+
 ul.todo {
   width: 100%;
   float: left;
